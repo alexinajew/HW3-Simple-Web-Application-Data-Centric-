@@ -20,7 +20,7 @@ namespace MvcMovie.Controllers
         }
 
         // GET: Movies
-        public async Task<IActionResult> Index(string movieGenre, string searchString)
+        public async Task<IActionResult> Index(string movieGenre, string searchString, decimal? minPrice, decimal? maxPrice)
         {
             if (_context.Movie == null)
             {
@@ -42,6 +42,19 @@ namespace MvcMovie.Controllers
             if (!string.IsNullOrEmpty(movieGenre))
             {
                 movies = movies.Where(x => x.Genre == movieGenre);
+            }
+
+            if (minPrice.HasValue && maxPrice.HasValue)
+            {
+                movies = movies.Where(x => x.Price >= minPrice.Value && x.Price <= maxPrice.Value);
+            }
+            else if (minPrice.HasValue)
+            {
+                movies = movies.Where(x => x.Price >= minPrice.Value);
+            }
+            else if (maxPrice.HasValue)
+            {
+                movies = movies.Where(x => x.Price <= maxPrice.Value);
             }
 
             var movieGenreVM = new MovieGenreViewModel

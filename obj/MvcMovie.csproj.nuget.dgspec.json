@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\@myStuff\\CMU\\Data Centric\\HW0\\MvcMovie\\MvcMovie.csproj": {}
+    "D:\\Third Year\\Data Centric\\HW3 Simple Web Application\\MvcMovie.csproj": {}
   },
   "projects": {
-    "C:\\@myStuff\\CMU\\Data Centric\\HW0\\MvcMovie\\MvcMovie.csproj": {
+    "D:\\Third Year\\Data Centric\\HW3 Simple Web Application\\MvcMovie.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\@myStuff\\CMU\\Data Centric\\HW0\\MvcMovie\\MvcMovie.csproj",
+        "projectUniqueName": "D:\\Third Year\\Data Centric\\HW3 Simple Web Application\\MvcMovie.csproj",
         "projectName": "MvcMovie",
-        "projectPath": "C:\\@myStuff\\CMU\\Data Centric\\HW0\\MvcMovie\\MvcMovie.csproj",
-        "packagesPath": "C:\\Users\\Win10\\.nuget\\packages\\",
-        "outputPath": "C:\\@myStuff\\CMU\\Data Centric\\HW0\\MvcMovie\\obj\\",
+        "projectPath": "D:\\Third Year\\Data Centric\\HW3 Simple Web Application\\MvcMovie.csproj",
+        "packagesPath": "C:\\Users\\alexi\\.nuget\\packages\\",
+        "outputPath": "D:\\Third Year\\Data Centric\\HW3 Simple Web Application\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Win10\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\alexi\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
@@ -37,7 +37,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -79,6 +80,24 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-arm64",
+              "version": "[8.0.20, 8.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
@@ -87,7 +106,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
